@@ -12,7 +12,7 @@ export const entries: Entry[] = [
     title: "The Legacy code ~The Farmer's Code~",
     overview: "AIと伝統の「魂」が出会う、壮大なショートフィルム。日本の農業が直面する超高齢化と担い手不足。貴重な「技」と「知恵」が失われゆく危機の中、この作品はデータ重視の「AI」と、言葉にできないベテランの「勘」＝「生き様」との対立、そして和解の物語を描きます。AIは伝統を奪うのではなく、その「魂」を「翻訳」し、未来へ継承するパートナーになり得る―。スーツやカジュアルな服でスマートに働く主人公の姿を通じて、テクノロジーと伝統が融合する「これからの農業」の可能性を、ドラマチックに表現しています。",
     youtubeUrl: "https://youtu.be/atar4wbB7eI",
-    thumbnail: "http://metagri-labo.com/wp-content/uploads/2025/11/The_Legacy_Code.png",
+    thumbnail: "https://metagri-labo.com/wp-content/uploads/2025/11/The_Legacy_Code.png",
     aiTools: ["Veo 3.1", "Kling 2.5", "Hailuo", "Midjourney", "ElevenLabs"],
     music: "Suno（AI作曲）",
     message: "科学技術系研究者からZ世代へ。技術職である農業は、皆さんの新しい感性次第で、もっとクリエイティブで魅力的な産業になります。固定観念を壊し、この「レガシー」を未来へ繋ぐ主役になってください。",

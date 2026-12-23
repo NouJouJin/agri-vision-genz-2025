@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     description: '観る、感じる、選ぶ～Next Generation Agriculture～ あなたの一票で、日本の農業の未来を変える。投票した全員に限定特典をプレゼント！',
     images: [
       {
-        url: 'http://metagri-labo.com/wp-content/uploads/2025/11/88725afb02f5d4e5475d3ae2dcca3398.png',
+        url: 'https://metagri-labo.com/wp-content/uploads/2025/11/88725afb02f5d4e5475d3ae2dcca3398.png',
         width: 1920,
         height: 1080,
         alt: 'AGRI VISION for Gen Z - 投票キャンペーン',
@@ -31,12 +31,12 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: '投票で豪華特典GET！｜AGRI VISION for Gen Z',
     description: '観る、感じる、選ぶ～Next Generation Agriculture～ あなたの一票で、日本の農業の未来を変える。',
-    images: ['http://metagri-labo.com/wp-content/uploads/2025/11/88725afb02f5d4e5475d3ae2dcca3398.png'],
+    images: ['https://metagri-labo.com/wp-content/uploads/2025/11/88725afb02f5d4e5475d3ae2dcca3398.png'],
   },
   icons: {
-    icon: 'http://metagri-labo.com/wp-content/uploads/2025/06/7b4279d2e6a9adb876529df2fcc013c1.png',
-    shortcut: 'http://metagri-labo.com/wp-content/uploads/2025/06/7b4279d2e6a9adb876529df2fcc013c1.png',
-    apple: 'http://metagri-labo.com/wp-content/uploads/2025/06/7b4279d2e6a9adb876529df2fcc013c1.png',
+    icon: 'https://metagri-labo.com/wp-content/uploads/2025/06/7b4279d2e6a9adb876529df2fcc013c1.png',
+    shortcut: 'https://metagri-labo.com/wp-content/uploads/2025/06/7b4279d2e6a9adb876529df2fcc013c1.png',
+    apple: 'https://metagri-labo.com/wp-content/uploads/2025/06/7b4279d2e6a9adb876529df2fcc013c1.png',
   },
 };
 

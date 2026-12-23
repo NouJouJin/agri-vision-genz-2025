@@ -106,7 +106,7 @@ export default function GenZHero() {
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="http://metagri-labo.com/wp-content/uploads/2025/11/88725afb02f5d4e5475d3ae2dcca3398.png"
+              src="https://metagri-labo.com/wp-content/uploads/2025/11/88725afb02f5d4e5475d3ae2dcca3398.png"
               alt="AGRI VISION for Gen Z - 結果発表"
               className="w-full h-auto"
             />
